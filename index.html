@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>生徒さん用マニュアル｜Nurse Path+</title>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GBCRRCG4PH"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-GBCRRCG4PH');</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1d1f;--sub:#6e6e73;--line:#d2d2d7;--bg:#fff;--gray:#f5f5f7;--accent:#0071e3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans JP",-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased}
+a{color:var(--accent)}
+.wrap{max-width:720px;margin:0 auto;padding:0 20px}
+header{padding:72px 0 40px;text-align:center}
+.eyebrow{font-size:14px;color:var(--sub);letter-spacing:.08em}
+h1{font-size:44px;line-height:1.2;font-weight:700;margin:12px 0 16px;word-break:auto-phrase}
+.lead{color:var(--sub);word-break:auto-phrase}
+nav.toc{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+nav.toc a{font-size:14px;padding:8px 16px;border-radius:980px;background:var(--gray);color:var(--ink);text-decoration:none}
+section{padding:64px 0}
+section.gray{background:var(--gray)}
+h2{font-size:28px;font-weight:700;margin-bottom:8px;word-break:auto-phrase}
+.h2sub{color:var(--sub);font-size:15px;margin-bottom:24px;word-break:auto-phrase}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:24px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.num{font-size:40px;line-height:1;font-weight:700;color:var(--accent)}
+.who{font-size:12px;color:var(--sub);letter-spacing:.04em;margin-bottom:2px}
+.step h3{font-size:20px;font-weight:700;margin-bottom:6px;word-break:auto-phrase}
+.step p{word-break:auto-phrase}
+.note{font-size:13px;color:var(--sub);margin-top:8px;word-break:auto-phrase}
+.btn{display:inline-block;margin-top:14px;padding:12px 22px;border-radius:980px;background:var(--ink);color:#fff;text-decoration:none;font-size:15px;font-weight:500}
+.video{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;margin-top:14px;background:#000}.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.illust{width:100%;aspect-ratio:16/9;background:var(--gray);border-radius:18px;margin-top:14px;display:flex;align-items:center;justify-content:center;color:var(--sub);font-size:13px}
+section.gray .illust{background:#fff}
+.tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tab{background:#fff;border-radius:18px;padding:20px}
+.tab h3{font-size:16px;font-weight:700;margin-bottom:4px;letter-spacing:-.02em}
+.tab .when{font-size:12px;color:var(--accent);font-weight:500;margin-bottom:6px}
+.tab p{font-size:14px;color:var(--sub);line-height:1.65}
+.todo{border-top:1px solid var(--line);counter-reset:t}
+.todo li{list-style:none;display:grid;grid-template-columns:40px 1fr;gap:8px;padding:16px 0;border-bottom:1px solid var(--line)}
+.todo li::before{counter-increment:t;content:counter(t);font-size:22px;font-weight:700;color:var(--accent);line-height:1.3}
+.todo b{display:block;font-weight:700}
+.todo span{font-size:14px;color:var(--sub);word-break:auto-phrase}
+.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.tool{background:var(--gray);border-radius:18px;padding:20px}
+.tool h3{font-size:16px;font-weight:700;margin-bottom:4px;letter-spacing:-.02em}
+.tool p{font-size:14px;color:var(--sub);line-height:1.65}
+.tool a{font-size:14px;display:inline-block;margin-top:8px}
+.price{font-size:13px;color:var(--sub)}
+.price b{font-size:28px;color:var(--accent);font-weight:700;margin:0 2px}
+details{background:#fff;border-radius:14px;padding:18px 20px;margin-bottom:10px}
+summary{font-weight:500;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details p{margin-top:10px;color:var(--sub);font-size:15px}
+.cta{text-align:center}
+.cta p{color:var(--sub);margin-bottom:8px}
+footer{font-size:12px;color:var(--sub);text-align:center;padding:24px 0 40px}
+@media (max-width:600px){
+  header{padding:48px 0 28px}
+  h1{font-size:32px}
+  h2{font-size:24px}
+  section{padding:48px 0}
+  .step{grid-template-columns:40px 1fr;gap:12px}
+  .num{font-size:30px}
+  .tabs,.tools{gap:10px}
+  .tab,.tool{padding:16px}
+}
+
+.shotrow{display:grid;grid-template-columns:1fr 220px;gap:24px;align-items:start;padding:28px 0;border-top:1px solid var(--line)}
+.shotrow:last-child{border-bottom:1px solid var(--line)}
+.shotrow h3{font-size:20px;font-weight:700;margin-bottom:6px;word-break:auto-phrase}
+.shotrow p{word-break:auto-phrase}
+.shotrow .k{font-size:13px;color:var(--accent);font-weight:500;margin-bottom:2px}
+.shot{width:100%;border-radius:22px;border:1px solid var(--line);display:block}
+section.gray .shot{border-color:#e5e5ea}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rm{width:100%;border-radius:14px;border:1px solid var(--line);display:block;margin:6px 0 20px}
+.btns{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.b{background:#fff;border-radius:18px;padding:18px 20px}
+.b h3{font-size:16px;font-weight:700;margin-bottom:4px}
+.b p{font-size:14px;color:var(--sub);line-height:1.65}
+ol.plain{padding-left:1.3em;margin-top:6px}
+ol.plain li{margin:4px 0}
+.mark{color:#ff3b30;font-weight:700}
+@media (max-width:600px){
+  .shotrow{grid-template-columns:1fr;gap:14px}
+  .shotrow .shot,.shotrow .pair{max-width:260px}
+  .btns{grid-template-columns:1fr}
+}
+.goal{margin:20px 0 0;padding:18px 20px;border-radius:16px;background:#e8f8ee;color:#0a7a35;font-size:15px}.goal b{display:block;font-size:20px;margin-bottom:2px}
+</style>
+</head>
+<body>
+
+<header class="wrap">
+  <p class="eyebrow">Nurse Path+ オンラインスクール</p>
+  <h1>生徒さん用マニュアル</h1>
+  <p class="lead">ようこそ、Nurse Path+へ。<br>入会後の流れと、LINE・アプリの使い方を<br>この1ページにまとめました。</p>
+  <nav class="toc">
+    <a href="#flow">入会の流れ</a>
+    <a href="#line">サポートLINE</a>
+    <a href="#openchat">オープンチャット</a>
+    <a href="#app">アプリ</a>
+    <a href="#moshi">模試を受けたら</a>
+    <a href="#tube">チューブ・図書館</a>
+    <a href="#meet">面談の予約</a>
+    <a href="#first">最初にやること</a>
+    <a href="#tools">使えるもの</a>
+    <a href="#faq">よくある質問</a>
+  </nav>
+</header>
+
+<section id="flow">
+  <div class="wrap">
+    <h2>入会の流れ</h2>
+    <p class="h2sub">この順番で進みます。</p>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/LTbrjXso7lo" title="入会の流れ（個人）" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">うまく再生できないときは <a href="https://youtu.be/LTbrjXso7lo">YouTubeで開く</a></p>
+    <div style="margin-top:24px"></div>
+    <div class="step"><div class="num">1</div><div>
+      <p class="who">あなた</p>
+      <h3>公式LINEで「サポート」と送る</h3>
+      <p>公式LINEに「サポート」とだけ送ってください。料金の案内と、受講者プロフィールのフォームが届きます。</p>
+    </div></div>
+    <div class="step"><div class="num">2</div><div>
+      <p class="who">あなた</p>
+      <h3>プロフィールを記入する</h3>
+      <p>学校・学年・模試の点数・得意と苦手などを入力します。受講するプランもここで選びます。</p><p class="note">ここで書いた内容をもとに、あなた専用のページを用意します。</p>
+    </div></div>
+    <div class="step"><div class="num">3</div><div>
+      <p class="who">Nurse Path+</p>
+      <h3>署名のメールが届く</h3>
+      <p>数分で、フォームに書いたメールアドレスに、あなた専用の署名リンクが届きます。</p><p class="note">数分たっても届かないときは、迷惑メールを確認してから、公式LINEで教えてください。</p>
+    </div></div>
+    <div class="step"><div class="num">4</div><div>
+      <p class="who">あなた</p>
+      <h3>誓約書に指でサインする</h3>
+      <p>メールのリンクを開き、内容を読んで、スマホの画面に指でサインします。紙や印刷はいりません。</p>
+    </div></div>
+    <div class="step"><div class="num">5</div><div>
+      <p class="who">かず学長</p>
+      <h3>お支払いのメールが届く</h3>
+      <p>署名ができたら、かず学長が内容を確認して、お支払いのフォームをメールで送ります。</p>
+    </div></div>
+    <div class="step"><div class="num">6</div><div>
+      <p class="who">あなた</p>
+      <h3>お支払いをする</h3>
+      <p>コンビニ・クレジットカード・銀行振込の中から選んで、お支払いください。</p>
+    </div></div>
+    <div class="step"><div class="num">7</div><div>
+      <p class="who">あなた</p>
+      <h3>サポートLINEを追加する</h3>
+      <p>お支払いが確認できたら、サポートLINEのリンクを送ります。リンクから、サポートLINEを友だち追加します。質問や毎日の問題の答えは、ここに送ります。</p><a class="btn" href="https://lin.ee/seT1pdW">サポートLINEを追加</a><p class="note">公式LINEとサポートLINEは別のLINEです。質問はサポートLINEへ。</p>
+    </div></div>
+    <div class="goal"><b>ここまでできたらOK！</b>サポートLINEを追加できたら、入会の手続きはおしまいです。</div>
+    <h3 style="font-size:18px;margin:36px 0 4px">このあと</h3>
+    <p class="h2sub" style="margin-bottom:8px">サポートLINEで、担当がご案内します。</p>
+    <div class="step"><div class="num">・</div><div>
+      <p class="who">Nurse Path+</p>
+      <h3>アプリが使える（フルサポートの方）</h3>
+      <p>生徒番号とアプリ「Nurse Path+ ダッシュボード」のリンクを、メールでお送りします。本名と生徒番号で開けます。</p>
+    </div></div>
+    <div class="step"><div class="num">・</div><div>
+      <p class="who">Nurse Path+</p>
+      <h3>サポートLINEでご連絡</h3>
+      <p>サポートの開始日や面談の日時を、サポートLINEで担当が聞きます。</p>
+    </div></div>
+    <div class="step"><div class="num">・</div><div>
+      <p class="who">かず学長</p>
+      <h3>かず学長と初回面談</h3>
+      <p>今の成績や生活リズムを聞きながら、勉強のやり方とサービスの使い方を一緒に決めていきます。</p>
+    </div></div>
+    <h3 style="font-size:18px;margin:36px 0 8px">使い方の動画</h3>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/249YgUNfilY" title="アプリとサポートLINEの使い方" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">うまく再生できないときは <a href="https://youtu.be/249YgUNfilY">YouTubeで開く</a></p>
+  </div>
+</section>
+
+<section id="line" class="gray">
+  <div class="wrap">
+    <h2>サポートLINEの使い方</h2>
+    <p class="h2sub">トーク画面の下のメニュー（リッチメニュー）から、ぜんぶ開けます。</p>
+    <img class="rm" src="img/richmenu.jpg" alt="サポートLINEのメニュー" loading="lazy">
+    <div class="btns">
+      <div class="b"><h3>概要</h3><p>押すと、使い方の動画（アプリとこのLINE・チューブ・図書館）と芋づる勉強法の動画が届きます。フルサポートの方には、成績表（アプリ）のリンクも届きます。<b>迷ったらまずここ。</b></p></div>
+      <div class="b"><h3>アプリ</h3><p>Nurse Path+の学習アプリの一覧です。国試クイズ・正答率別クイズ・自習室・早押しバトルなど。</p></div>
+      <div class="b"><h3>フォーム管理</h3><p>模試分析フォーム・ご意見フォーム・転職サポートがまとまっています。</p></div>
+      <div class="b"><h3>面談サポート</h3><p>かず学長・担当の看護師との面談（Zoom）の予約ページが開きます。</p></div>
+      <div class="b"><h3>勉強会スケジュール</h3><p>Zoom勉強会の予定が見られます。</p></div>
+      <div class="b"><h3>ONLINE TUBE BOOK</h3><p>オンラインチューブ（勉強会の録画）とオンライン図書館（講義資料）の入り口が届きます。</p></div>
+    </div>
+    <p class="note" style="margin-top:16px">勉強・実習の質問は、このトークにそのまま送ってください。担当の看護師が答えます。</p>
+  </div>
+</section>
+
+<section id="openchat">
+  <div class="wrap">
+    <h2>オープンチャットの使い方</h2>
+    <p class="h2sub">部屋は2つあります。招待は担当からお送りします。</p>
+    <div class="tabs" style="grid-template-columns:1fr 1fr">
+      <div class="tab" style="background:var(--gray)"><p class="when">勉強会受け放題・フルサポートの方</p><h3>Nurse Path+ の部屋</h3><p>全体のお知らせと、毎日の問題「かずからの挑戦状」が届きます。</p></div>
+      <div class="tab" style="background:var(--gray)"><p class="when">お知らせ・自習室</p><h3>かず学長のつぶやき部屋</h3><p>自習室や朝活の案内があります。なんでも気軽につぶやいてください。</p></div>
+    </div>
+    <p class="note" style="margin-top:14px">問題の答えや相談は、オープンチャットではなく<b>サポートLINEのトーク</b>に送ってください。担当から一人ずつ返信が届きます。</p>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/1adsxMRNW4g" title="オープンチャットの使い方" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">うまく再生できないときは <a href="https://youtu.be/1adsxMRNW4g">YouTubeで開く</a></p>
+  </div>
+</section>
+
+<section id="app">
+  <div class="wrap">
+    <h2>アプリ「Nurse Path+ ダッシュボード」の使い方</h2>
+    <p class="h2sub">成績・目標・面談の記録が、スマホでひと目で見られます。今までのスプレッドシートとつながっているので、どちらで見ても同じ内容です。<span class="mark">赤い枠</span>が押すところです。</p>
+
+    <div class="shotrow"><div>
+      <p class="k">STEP 1</p>
+      <h3>本名と生徒番号で開く</h3>
+      <p>入会後のメールか、サポートLINEの「概要」から、アプリのリンクを開きます。名前（本名）と生徒番号を入れて「ひらく」を押します。</p>
+      <p class="note">一度ひらくと、次からは入力なしで開けます。生徒番号がわからないときは、サポートLINEで聞いてください。</p>
+    </div><img class="shot" src="img/login.jpg" alt="ログイン画面" loading="lazy"></div>
+
+    <div class="shotrow"><div>
+      <p class="k">STEP 2</p>
+      <h3>ホーム画面に追加する</h3>
+      <p>アプリのように、スマホのホーム画面から1回で開けるようになります。</p>
+      <ol class="plain">
+        <li><b>iPhone（Safari）</b>：下の共有ボタン（□と↑）→「ホーム画面に追加」</li>
+        <li><b>Android（Chrome）</b>：右上の︙ →「ホーム画面に追加」</li>
+      </ol>
+      <p class="note">LINEの中で開いたときは、右下の「…」から「ブラウザで開く」を選んでから追加してください。</p>
+    </div><div></div></div>
+
+    <div class="shotrow"><div>
+      <p class="k">ホーム</p>
+      <h3>今日やることが、ここに全部</h3>
+      <p>本試験まであと何日か、「はじめにやること」「今月やること」、最新の成績、面談で決めた「次にやること」が見られます。</p>
+      <p class="note">下のボタンで、ホーム・成績・目標・面談・その他を切りかえます。スプレッドシートを直したときは、右上の「更新」を押すと最新になります。</p>
+    </div><div class="pair"><img class="shot" src="img/home.jpg" alt="ホーム" loading="lazy"><img class="shot" src="img/home2.jpg" alt="ホームの続き" loading="lazy"></div></div>
+
+    <div class="shotrow"><div>
+      <p class="k">成績</p>
+      <h3>模試とカンゴルーを、表とグラフで</h3>
+      <p>上の「模試」「カンゴルー」で切りかえます。平均点と合格ラインとの差、月ごとの点数と判定（○・×）、グラフが見られます。</p>
+    </div><div class="pair"><img class="shot" src="img/score.jpg" alt="成績" loading="lazy"><img class="shot" src="img/graph.jpg" alt="グラフ" loading="lazy"></div></div>
+
+    <div class="shotrow"><div>
+      <p class="k">成績を入れる</p>
+      <h3>右下の「＋記録する」</h3>
+      <p>月・模試の種類・必修・一般・状況設定を入れて「保存する」。スプレッドシートにも自動で入ります。同じ月に2回受けても大丈夫です。</p>
+    </div><div class="pair"><img class="shot" src="img/addbtn.jpg" alt="記録するボタン" loading="lazy"><img class="shot" src="img/addsheet.jpg" alt="記録する画面" loading="lazy"></div></div>
+
+    <div class="shotrow"><div>
+      <p class="k">目標</p>
+      <h3>月目標・夢シート・スケジュール</h3>
+      <p>上の3つで切りかえて、そのまま書いて「保存する」。月目標は面談までに書いておきます。スケジュールは、仕事の日・休日・学校の日ごとに1日の予定を入れると、勉強時間が出ます。</p>
+    </div><div class="pair"><img class="shot" src="img/goal.jpg" alt="月目標" loading="lazy"><img class="shot" src="img/sched.jpg" alt="スケジュール" loading="lazy"></div></div>
+
+    <div class="shotrow"><div>
+      <p class="k">面談</p>
+      <h3>面談の記録と、次にやること</h3>
+      <p>前回の面談から何日たったか、これまでの面談で話したことと「次にやること」が見られます。面談の予約もここから。</p>
+    </div><img class="shot" src="img/meet.jpg" alt="面談" loading="lazy"></div>
+
+    <div class="shotrow"><div>
+      <p class="k">その他</p>
+      <h3>リンク・やること・使い方</h3>
+      <p>サポートLINEや面談予約などのリンク、「はじめにやること」のチェック表、アプリの使い方が見られます。チェックを入れるとスプレッドシートにも反映されます。</p>
+    </div><div class="pair"><img class="shot" src="img/more.jpg" alt="その他" loading="lazy"><img class="shot" src="img/task.jpg" alt="やること" loading="lazy"></div></div>
+  </div>
+</section>
+
+<section id="moshi" class="gray">
+  <div class="wrap">
+    <h2>模試を受けたら</h2>
+    <p class="h2sub">この3つをセットでやると、次の勉強がはっきりします。</p>
+    <div class="step"><div class="num">1</div><div>
+      <h3>アプリで点数を入れる</h3>
+      <p>「成績」→ 右下の「＋記録する」。</p>
+    </div></div>
+    <div class="step"><div class="num">2</div><div>
+      <h3>模試分析を申し込む</h3>
+      <p>「成績」の下の「模試分析」から、成績表の写真を送ります。かず学長が個別の分析レポートを作ります。</p>
+      <p class="note">1年（4月〜3月）に3回まで無料。アプリに、今年度あと何回無料かが出ます。ログインは不要です。</p>
+    </div></div>
+    <div class="step"><div class="num">3</div><div>
+      <h3>模試の面談を予約する</h3>
+      <p>同じところの「模試の面談を予約する」か、サポートLINEの「面談サポート」から、「模試の分析コース」を選んで予約します。</p>
+    </div></div>
+    <img class="shot" style="max-width:260px;margin-top:20px" src="img/analysis.jpg" alt="模試分析" loading="lazy">
+  </div>
+</section>
+
+<section id="tube">
+  <div class="wrap">
+    <h2>オンラインチューブ・オンライン図書館</h2>
+    <p class="h2sub">勉強会の録画はチューブ、資料は図書館にあります。入口はサポートLINEの「ONLINE TUBE BOOK」です。</p>
+
+    <div class="shotrow"><div>
+      <p class="k">動画</p>
+      <h3>オンラインチューブ</h3>
+      <ol class="plain">
+        <li>サポートLINEのメニュー右下「ONLINE TUBE BOOK」を押す。🔑のマークで合言葉が出るので、それを入れて入る</li>
+        <li>初めての日だけ、名前をローマ字で入れる（例：yukari）</li>
+        <li>分野や検索で動画を選ぶ。見た数と「お気に入り」が残ります</li>
+      </ol>
+      <p class="note">名前は毎回同じつづりで入れてください。つづりが変わると、見た記録が別になります。</p>
+    </div><img class="shot" src="img/tube.jpg" alt="オンラインチューブの入口" loading="lazy"></div>
+    <div class="video" style="margin-top:14px"><iframe src="https://www.youtube-nocookie.com/embed/9JwYL5Bf75o" title="オンラインチューブの使い方" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">うまく再生できないときは <a href="https://youtu.be/9JwYL5Bf75o">YouTubeで開く</a></p>
+
+    <div class="shotrow"><div>
+      <p class="k">資料</p>
+      <h3>オンライン図書館</h3>
+      <ol class="plain">
+        <li>チューブと同じ合言葉で入る</li>
+        <li>コーナー（教材・問題集・解剖生理・勉強会資料）を選ぶか、上の検索に言葉を入れる</li>
+        <li>勉強会のあとの資料も、ここに入ります</li>
+      </ol>
+    </div><img class="shot" src="img/library.jpg" alt="オンライン図書館の中" loading="lazy"></div>
+    <div class="video" style="margin-top:14px"><iframe src="https://www.youtube-nocookie.com/embed/XZA62gGoue4" title="オンライン図書館の使い方" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="note">うまく再生できないときは <a href="https://youtu.be/XZA62gGoue4">YouTubeで開く</a></p>
+  </div>
+</section>
+
+<section id="meet" class="gray">
+  <div class="wrap">
+    <h2>面談の予約</h2>
+    <p class="h2sub">サポートLINEの「面談サポート」を押すと、予約のページ（エルメ）が開きます。<b>面談は月1回まで無料</b>です。</p>
+
+    <div class="shotrow"><div>
+      <p class="k">STEP 1</p>
+      <h3>コースを選ぶ</h3>
+      <ol class="plain">
+        <li><b>基本コース</b>：毎月の面談（30分・無料）。ふだんはこれ</li>
+        <li><b>面談コース追加</b>（月2回目の面談）：同じ月に2回目を受けたいとき（30分・有料）</li>
+        <li><b>模試の分析コース</b>：模試分析フォームを送ったあと（30分・無料・担当はかず学長）</li>
+        <li><b>転職</b>：転職の相談（60分・無料）</li>
+      </ol>
+      <p class="note">その月の2回目は「基本コース」ではなく「面談コース追加」を選んでください。</p>
+    </div><img class="shot" src="img/meet_course.jpg" alt="コースを選ぶ画面" loading="lazy"></div>
+
+    <div class="shotrow"><div>
+      <p class="k">STEP 2</p>
+      <h3>担当を選ぶ</h3>
+      <p>話したい看護師を選んで「このスタッフを選択する」。名前を押すと、その人の説明が見られます。</p>
+    </div><img class="shot" src="img/meet_staff.jpg" alt="スタッフを選ぶ画面" loading="lazy"></div>
+
+    <div class="shotrow"><div>
+      <p class="k">STEP 3</p>
+      <h3>日時を選んで確定</h3>
+      <p>○がついている日が予約できる日です。日にちと時間を選んで「内容の最終確認にすすむ」→ 確定します。</p>
+      <p class="note">予約の確認・キャンセルは、同じページの右上のメニュー →「予約履歴一覧」から。</p>
+    </div><img class="shot" src="img/meet_date.jpg" alt="日時を選ぶ画面" loading="lazy"></div>
+  </div>
+</section>
+
+<section id="first">
+  <div class="wrap">
+    <h2>最初にやること</h2>
+    <p class="h2sub">アプリの「その他」→「やること」と同じです。初回面談までに進めておくと、面談がぐっと濃くなります。</p>
+    <ol class="todo">
+      <li><div><b>サイトを確認する</b><span>Nurse Path+のサービスの全体像をつかみます。</span></div></li>
+      <li><div><b>使い方の動画を見る</b><span>アプリとサポートLINEの使い方がわかります。</span></div></li>
+      <li><div><b>電子書籍を読む</b><span>かず学長の勉強のノウハウをまとめた本です。</span></div></li>
+      <li><div><b>サポート用のLINEを追加する</b><span>質問や、毎日の問題の答えはここに送ります。</span></div></li>
+      <li><div><b>看護師の夢シートを書く</b><span>アプリの「目標」→「夢シート」。何のために国試に合格するのかを、言葉にしておきます。</span></div></li>
+      <li><div><b>これまでの成績を入力する</b><span>アプリの「成績」→「＋記録する」。過去の模試と、前回の国試を受けた方はその点数も。</span></div></li>
+      <li><div><b>今月の目標を書く</b><span>アプリの「目標」→「月目標」。数字で評価できる目標にします。</span></div></li>
+      <li><div><b>1日のスケジュールを書く</b><span>アプリの「目標」→「スケジュール」。勉強時間の目安は、学生120分・社会人90分です。</span></div></li>
+      <li><div><b>「芋づるのコツ」の動画を見る</b><span>関連づけて覚える勉強法です。サポートLINEの「概要」から見られます。</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="tools" class="gray">
+  <div class="wrap">
+    <h2>使えるもの</h2>
+    <p class="h2sub">コースによって使えるものが変わります。どれを使うかは、初回面談で一緒に決めます。</p>
+    <div class="tabs" style="margin-bottom:28px"><div class="tab" style="background:#fff;border:2px solid var(--accent)"><p class="when">フルサポートの方</p><h3>使うもの</h3><p>✓ サポートLINE<br>✓ 生徒ダッシュボード（成績表）<br>✓ オープンチャット「Nurse Path+の部屋」<br>✓ オープンチャット「かず学長のつぶやき部屋」</p></div><div class="tab" style="background:#fff;border:2px solid #14a37f"><p class="when" style="color:#14a37f">そのほかの方</p><h3>使うもの</h3><p>✓ サポートLINE<br>✓ オープンチャット「かず学長のつぶやき部屋」<br><span style="font-size:12px">※勉強会受け放題の方は「Nurse Path+の部屋」にも入れます</span></p></div></div>
+    <div class="tools">
+      <div class="tool" style="background:#fff"><h3>サポートLINE</h3><p>勉強・実習の質問に、現役看護師が答えます。毎日の国試問題も届きます。</p></div>
+      <div class="tool" style="background:#fff"><h3>個別面談（Zoom）</h3><p>月1回。枠が埋まることがあるので、早めに予約してください。</p></div>
+      <div class="tool" style="background:#fff"><h3>Zoom勉強会</h3><p>かず学長の講義と、外部講師のセミナーです。</p></div>
+      <div class="tool" style="background:#fff"><h3>オンラインチューブ</h3><p>勉強会の録画を、いつでも見直せます。</p><a href="https://www.nurse-kazu.com/online-tube/">開く</a></div>
+      <div class="tool" style="background:#fff"><h3>オンライン図書館</h3><p>講義資料と事前学習の資料をまとめています。</p><a href="https://www.nurse-kazu.com/online-library/">開く</a></div>
+      <div class="tool" style="background:#fff"><h3>学習アプリ</h3><p>国試クイズ・自習室・早押しバトルなど。サポートLINEの「アプリ」から。</p><a href="https://kazunurse.github.io/support-line-apps/">開く</a></div>
+      <div class="tool" style="background:#fff"><h3>転職サポート</h3><p>転職したい人を、かず学長が一緒にサポートします。サポートLINEの「フォーム管理」から。相談は予約ページの「転職」で。</p><a href="https://nursewellness.online/tenshoku/">開く</a></div>
+      <div class="tool" style="background:#fff"><h3>AIチャット</h3><p>看護に特化したAIに、24時間いつでも質問できます。</p></div>
+    </div>
+    <h2 style="margin-top:48px">面談を増やしたいとき</h2>
+    <p class="h2sub">面談は月1回まで無料です。同じ月に2回目を受けたいときは、予約ページで「面談コース追加」（月2回目の面談）を選んでください。</p>
+      </div>
+</section>
+
+<section id="faq" class="gray" style="padding-top:0">
+  <div class="wrap">
+    <h2>よくある質問</h2>
+    <details><summary>アプリが開けません</summary><p>名前は本名（漢字）、生徒番号は「2026-○○」の形で入れてください。LINEの中でうまく開かないときは、右下の「…」から「ブラウザで開く」を選んでください。5回まちがえると15分ほど入れなくなります。それでも開かないときは、サポートLINEで聞いてください。</p></details>
+    <details><summary>スプレッドシートとアプリ、どちらを使えばいいですか？</summary><p>どちらでも大丈夫です。つながっているので、どちらで入れても同じ内容になります。スプレッドシートが苦手な人は、アプリだけで大丈夫です。</p></details>
+    <details><summary>チューブ・図書館の合言葉がわかりません</summary><p>サポートLINEの「ONLINE TUBE BOOK」を押すと届きます。届かないときは、サポートLINEで聞いてください。</p></details>
+    <details><summary>チューブで、前に見た記録が消えました</summary><p>名前のつづりが前と違うと、別の人として記録されます。前と同じつづり（ローマ字）で入り直してください。</p></details>
+    <details><summary>生徒番号を忘れました</summary><p>サポートLINEで「生徒番号」と送ってください。担当が返信します。</p></details>
+    <details><summary>面談の予約はどこからしますか？</summary><p>サポートLINEの「面談サポート」か、アプリの「面談」から予約できます。毎月の面談は「基本コース」を選んでください。</p></details>
+    <details><summary>同じ月に2回面談したいです</summary><p>面談は月1回まで無料です。2回目は予約ページで「面談コース追加」（月2回目の面談・有料）を選んでください。</p></details>
+    <details><summary>転職の相談もできますか？</summary><p>できます。サポートLINEの「フォーム管理」→「転職サポート」を見て、予約ページで「転職」を選んで予約してください。</p></details>
+    <details><summary>LINEの質問には、いつ返事がきますか？</summary><p>担当の看護師が、朝・昼・夕方・21時ごろに確認して返信します。</p></details>
+    <details><summary>勉強会に出られない日は？</summary><p>オンラインチューブに録画が入ります。あとから見ても大丈夫です。</p></details>
+    <details><summary>やめたいときは？</summary><p>前の月の末日までに、サポートLINEで知らせてください。</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <p>迷ったら、まずLINEに送ってください。</p>
+    <a class="btn" href="https://lin.ee/seT1pdW">サポートLINEを開く</a>
+  </div>
+</section>
+
+<footer>© Nurse Path+</footer>
+</body>
+</html>
